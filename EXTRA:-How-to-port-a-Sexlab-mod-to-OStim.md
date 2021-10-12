@@ -115,7 +115,7 @@ endif
 The equivalent for this in OStim would be:
 
 ```papyrus
-if OStim.IsFemale(actor1) ; if actor2 is female, actor1 should be dominant
+if OStim.IsFemale(actor2) ; if actor2 is female, actor1 should be dominant
     OStim.StartScene(actor1, actor2)
 else ; if actor2 isn't female, actor2 should be dominant
     OStim.StartScene(actor2, actor1)
