@@ -1,5 +1,6 @@
 # How to port a Sexlab mod to OStim
-## Written by Osmosiswrench
+
+_**Written by OsmosisWrench**_
 
 This will outline how to either port an existing sexlab mod to OStim, or in the advanced section at the bottom how to include support for both sexlab and ostim at the same time (Not yet done, soz). This will also cover the common gotcha's and differences that can trip you up when developing a port.
 
