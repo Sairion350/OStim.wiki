@@ -1,3 +1,5 @@
+_**Written by Sairion**_
+
 A very important part of ostim's API for me has been ease and speed of writing addon content for it, often that has meant cutting out rarely used features that would complicate the code (4 person scenes??).
 
 OStim being single-scene only has meant that many tricks and other shortcuts could be used in addon code that would not be possible if we had to manage multiple threads. However, even though they are uncommon there is a need for running 2 scenes at once. 
