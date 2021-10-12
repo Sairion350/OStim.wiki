@@ -83,7 +83,7 @@ In Sexlab, the setstage wouldn't fire until the scene finished, but with OStim t
 
 ```papyrus
 OStim.StartScene(dom, sub)
-While OStim.SceneRunning()
+While OStim.AnimationRunning()
     Utility.wait(1)
 endwhile
 quest.setstage(55)
@@ -121,6 +121,12 @@ else ; if actor2 isn't female, actor2 should be dominant
     OStim.StartScene(actor2, actor1)
 endif
 ```
+or simply
+```papyrus
+OStim.StartScene(actor1, actor2)
+```
+since OStim does gender auto-sorting for MF scenes in StartScene unless you override it with a property
+
 
 ## Removing Sexlab as an ESP master
 
