@@ -121,11 +121,11 @@ else ; if actor2 isn't female, actor2 should be dominant
     OStim.StartScene(actor2, actor1)
 endif
 ```
-or simply
+or simply:
 ```papyrus
 OStim.StartScene(actor1, actor2)
 ```
-since OStim does gender auto-sorting for MF scenes in StartScene unless you override it with a property
+...since OStim does gender auto-sorting for MF scenes in StartScene unless you override it with a property.
 
 
 ## Removing Sexlab as an ESP master
