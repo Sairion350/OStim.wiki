@@ -10,7 +10,7 @@ If you feel you don't have that, or find anything in this guide confusing then I
 
 ## Let's have a chat about permissions
 
-Out of both curtesy to the original creators and from a legal perspective, please don't post ports of mods you don't have permission to Sexlab or Nexus. It's just a bad look for everybody, and the last thing we need is more asinine modding Drama. 
+Out of both curtesy to the original creators and from a legal perspective, please don't post ports of mods you don't have permission to Loverslab or Nexus. It's just a bad look for everybody, and the last thing we need is more asinine modding Drama. 
 
 Obviously, if you're just porting this for yourself to use in private go ahead and do whatever you want. Nobody can control what you do on your computer in your own time.
 
