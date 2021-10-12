@@ -1,0 +1,1 @@
+Mirror of the Nexus articles, plus random guides and other stuff. This won't be formatted or updated very diligently, but hopefully this will help new addon authors.
