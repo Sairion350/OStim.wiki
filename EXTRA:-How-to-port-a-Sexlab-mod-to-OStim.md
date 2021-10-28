@@ -6,7 +6,7 @@ This will outline how to either port an existing sexlab mod to OStim, or in the 
 
 This guide is written under the assumption that you have a basic familiarity with both programming and papyrus, and a partial understanding of general Skyrim modding.
 
-If you feel you don't have that, or find anything in this guide confusing then I recommend checking out the follow guide on the Nexus: [Modding Skyrim - Scripter's Edition](https://www.nexusmods.com/skyrim/mods/70883/?)
+If you feel you don't have that, or find anything in this guide confusing then I recommend checking out the following guide on the Nexus: [Modding Skyrim - Scripter's Edition](https://www.nexusmods.com/skyrim/mods/70883/?)
 
 ## Let's have a chat about permissions
 
