@@ -57,7 +57,7 @@ For the second style of scene start, it's a little more complex. You'll have to 
 ## Replacing Script Properties
 
 You'll next need to open the mod up in the CK (Setting the mod to be the Active Plugin) but also include OStim.esp as one of the loaded plugins.  
-Next you'll want to open up whatever quest contains the script you just edited, go to the scripts page and select the Properties button and then add a new property. Call it OStim and link it to OSexIntergrationMain, it it doesn't show up as an option make sure you added OStim as a loaded plugin.
+Next you'll want to open up whatever quest contains the script you just edited, go to the scripts page and select the Properties button and then add a new property. Call it OStim and link it to OSexIntergrationMain, if it doesn't show up as an option make sure you added OStim as a loaded plugin.
 While you're here, remove the Sexlab Property from this script as well.
 
 ## Reworking extraneous Sexlab dependant code
