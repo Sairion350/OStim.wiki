@@ -50,7 +50,7 @@ sslThreadModel Model = SexLab.NewThread()
 Model.StartThread()
 ```
 
-If it's the first of the two, you'll find it's extremely easy to just line up the arguments of the ``Sexlab.QuickStart`` function to ``OStim.StarScene`` from ``OSexIntergrationMain.psc``
+If it's the first of the two, you'll find it's extremely easy to just line up the arguments of the ``Sexlab.QuickStart`` function to ``OStim.StartScene`` from ``OSexIntergrationMain.psc``
 
 For the second style of scene start, it's a little more complex. You'll have to actually read the code and understand what actors, animations etc it is pushing to the thread and instead set those as arguments for ``OStim.Startscene()``
 
